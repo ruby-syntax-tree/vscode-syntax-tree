@@ -507,9 +507,9 @@
     undici-types "~8.9.0"
 
 "@types/vscode@^1.75.0":
-  version "1.146.0"
-  resolved "https://registry.yarnpkg.com/@types/vscode/-/vscode-1.146.0.tgz#792b133b529abc57740a2722ebf366f88f806c75"
-  integrity sha512-OtU25faeM997QQsW+D07FN9cX06j+EEI4aQaPw/UO3HWlCM39N1W7fG8ewhdZKluut31KffyMsmDzJzgMu6t8Q==
+  version "1.150.0"
+  resolved "https://registry.yarnpkg.com/@types/vscode/-/vscode-1.150.0.tgz#e5788deea94be05f9a2038998e33d466c0e60f83"
+  integrity sha512-1o/yKUmMS2GUkF7dJbALShRsZT95RmYYhHgv5SVwQOO4k9owlrYprooxuzMd5KqWiUkm4lTZd7URkVu5SbFFOQ==
 
 "@typescript-eslint/eslint-plugin@8.76.0", "@typescript-eslint/eslint-plugin@^8.37.0":
   version "8.76.0"
