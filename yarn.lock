@@ -1199,12 +1199,12 @@ glob@^13.0.0:
     path-scurry "^2.0.2"
 
 glob@^15.0.0:
-  version "15.0.8"
-  resolved "https://registry.yarnpkg.com/glob/-/glob-15.0.8.tgz#9310cfd51deb27fbfd9abef24727d2ba55352b9a"
-  integrity sha512-7VD35dP9lPgD6E8QIlQcFxUv28cu04HE7EsLOzb4fvbJmdy3NazgLGMd+SGrZWjob0ZPYubRz95Am9M7bH/RDQ==
+  version "15.0.9"
+  resolved "https://registry.yarnpkg.com/glob/-/glob-15.0.9.tgz#8439e2e6e8cb6992dc89b3fea1793e12a9dd0757"
+  integrity sha512-EhPyXcDQZ2vj4bNPJp4+W69z70+i0WgA5CwgQhvGfJ7liP7r2hFHBC3n9W6eS/dxWqOgvWLHDw26W/PO7LVsAA==
   dependencies:
-    minimatch "^11.0.16"
-    path-scurry "^4.1.2"
+    minimatch "^11.0.19"
+    path-scurry "^4.1.4"
 
 globals@^17.0.0:
   version "17.15.0"
@@ -1561,7 +1561,7 @@ minimatch@^10.2.2, minimatch@^10.2.6:
   dependencies:
     brace-expansion "^5.0.8"
 
-minimatch@^11.0.1, minimatch@^11.0.16, minimatch@^11.0.5, minimatch@^11.0.9:
+minimatch@^11.0.1, minimatch@^11.0.19, minimatch@^11.0.5, minimatch@^11.0.9:
   version "11.0.21"
   resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.21.tgz#c1b322af84f4a09f531df21df294ac7b144c3882"
   integrity sha512-MhIDAXkYLC3dd86HJ0tXjjwa1f0KqNG9God8K4clEF1RoSPN2ewMH9qbglXX2r/ik/S1ihBgFUWYVre2jwTpVg==
@@ -1704,10 +1704,10 @@ path-scurry@^2.0.2:
     lru-cache "^11.0.0"
     minipass "^7.1.2"
 
-path-scurry@^4.1.2:
-  version "4.1.2"
-  resolved "https://registry.yarnpkg.com/path-scurry/-/path-scurry-4.1.2.tgz#c90d13278ca225826ff62241bab9eba849d61eb7"
-  integrity sha512-oq4e9nNEdqaaFQVKfx2agcXj8kQbUq0R3dHXYuI5vOUfDKgCamsNKqvpeEaCTJa2MkYSvsfH9s2RH0CSIzoBug==
+path-scurry@^4.1.4:
+  version "4.1.4"
+  resolved "https://registry.yarnpkg.com/path-scurry/-/path-scurry-4.1.4.tgz#9430c6be48c1d42267e320d69ada04a640e206fd"
+  integrity sha512-BbWFe6YCp4XxBVXBsoZwkQWr+hvVJnfVQNIQ8uE1OqLklAdM2WMRtY4qrMQZHyLT7bQPrkoA4HZB7grXy9vCRw==
 
 pend@~1.2.0:
   version "1.2.0"
